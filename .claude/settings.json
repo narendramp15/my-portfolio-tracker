@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm show pdf-parse --json)",
+      "PowerShell(npm show pdfjs-dist --json)",
+      "Bash(Get-Content \"C:\\\\Users\\\\naren\\\\project\\\\my-portfolio-tracker\\\\node_modules\\\\@swc\\\\helpers\\\\package.json\")",
+      "Bash(Select-Object -First 10)",
+      "PowerShell(dir \"C:\\\\Users\\\\naren\\\\project\\\\my-portfolio-tracker\\\\.next\\\\dev\\\\server\\\\chunks\\\\ssr\" | Where-Object { $_.Name -match \"interop\" } | Select-Object Name)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\naren\\\\project\\\\my-portfolio-tracker\\\\node_modules\\\\next\\\\dist\\\\docs\" -Recurse | Where-Object { $_.Name -match \"turbo\" } | Select-Object FullName)",
+      "Bash(xargs grep -l \"serverExternalPackages\\\\|serverComponentsExternalPackages\")",
+      "Bash(npm install *)"
+    ]
+  }
+}
